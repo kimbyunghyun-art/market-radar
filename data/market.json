@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "cycle": "2026-11",
   "headline": "3분기 실적 시즌 결과 글로벌 건설기계는 '매출 성장·마진 압박' 국면: Cat(+17%)·Volvo CE(유기 +12%)·Sandvik(+25%)·Epiroc(+10%)은 북미·유럽·광산 호조로 호실적, 코마츠는 분기 최대 매출에도 영업이익 -1.2%(관세·원가), 중국 3사는 환손실로 이익 감소. 중국 굴착기 1~10월 +22.0%(수출 +28.4%, 수출>내수), 일본 CEMA 11개월 연속 출하 증가, OHR 2026 글로벌 판매 +3% 전망. 자사는 10/23 정석현·김병현 각자대표 체제 전환, 3분기 보고서 11/16 전후 제출 예정.",
   "kpis": [
@@ -1422,76 +1422,76 @@
   },
   "news": [
     {
+      "d": "2026-11-27",
+      "t": "줌라이언, bauma CHINA 2026서 60여 종 전시(절반이 신에너지) — 300t급 전동 크롤러크레인 ZCC3000AEV(400kWh, 24시간+ 가동), 400t급 유선전동 굴착기 ZE4000GEL(1,500kW), 73m 전동 콘크리트펌프카(에너지 -46%)",
+      "tag": "기업",
+      "u": "https://en.prnasia.com/releases/apac/zoomlion-showcases-advanced-electric-equipment-and-integrated-energy-solutions-at-bauma-china-2026-558392.shtml"
+    },
+    {
+      "d": "2026-11-27",
+      "t": "CCMA: 중국 1~10월 굴착기 판매 234,499대(+22.0%)·로더 약 129,000대(+23.5%) — 다수 업체 수출 비중 50% 상회, 해외가 성장 축",
+      "tag": "제품",
+      "u": "https://longbridge.com/en/news/307020875"
+    },
+    {
+      "d": "2026-11-26",
+      "t": "LiuGong, bauma CHINA 2026에 39대 전시(신제품 60%+, 전동·지능화 90%) — 400t 9400F 굴착기·8128TE 전동로더·DE100CE 전동덤프 세계 첫 공개, NetEase와 무인 전동굴착기 922FE, 인도네시아 Alamtri에 DW165CH 하이브리드 트럭 첫 해외 인도",
+      "tag": "기업",
+      "u": "https://finscans.com/news/2026/11/26/liugong-unveils-39-new-machines-and-hybrid-trucks-at-bauma"
+    },
+    {
+      "d": "2026-11-26",
+      "t": "베트남 북남고속철(1,541km·약 673억달러) 설계 TV-02 패키지 계약 체결(11/25, 10.2조동≈5,300억원·30개월) — 국가철도공단·삼보·유신+SYSTRA+TEDI 8개사 컨소시엄, 본공사·시스템 입찰의 전 단계",
+      "tag": "지역",
+      "u": "https://www.fnnews.com/news/202611261257575412"
+    },
+    {
+      "d": "2026-11-26",
+      "t": "한국 10월 전문건설 수주 추정 9조5,610억원(+28.5%), 하도급 6조3,030억원(+39.1%) — 건설정책연구원 11월 RICON 동향",
+      "tag": "지역",
+      "u": "https://www.kmecnews.co.kr/news/articleView.html?idxno=52976"
+    },
+    {
+      "d": "2026-11-25",
+      "t": "디어 FY26 4Q: 건설·임업 매출 $37.9억(+12%)·영업이익 $3.39억(-3%), 연간 순이익 $48.6억(-3%) — FY27 순이익 $45~52.5억 가이던스, 건설·임업 매출 보합~+10% 전망",
+      "tag": "기업",
+      "u": "https://www.sec.gov/Archives/edgar/data/0000315189/000110465926131741/de-ex99d1.htm"
+    },
+    {
+      "d": "2026-11-25",
+      "t": "인도 내각, 건설·인프라장비(CIE) 제조생태계 육성 1.1조루피 스킴 승인 — 증분매출의 13→8% 판매연동 인센티브 5년(FY29~33), 시험설비 375억루피 지원, 시장 9,750억루피(FY25)→2.28조루피(FY30) 목표",
+      "tag": "지역",
+      "u": "https://www.business-standard.com/industry/news/cabinet-approves-11-000-cr-scheme-for-construction-equipment-manufacturing-126112500797_1.html"
+    },
+    {
+      "d": "2026-11-25",
+      "t": "볼보CE, 세계 첫 A40 Electric 굴절식 덤프 4대를 영국 Lower Thames Crossing(BMJV)에 투입 — 적재 39t·540kWh 배터리·약 6시간 가동, 350kW 급속충전 1시간(10→90%), 그린수소 발전기로 현장 충전",
+      "tag": "제품",
+      "u": "https://www.volvoce.com/global/en/news-and-events/news-and-stories/2026/lower-thames-crossing-becomes-worlds-first-project-to-deploy-volvo-a40-electric/"
+    },
+    {
+      "d": "2026-11-25",
+      "t": "산드빅(Rammer 모회사), 브라질 광산 마모·예비부품社 Del Rey Minerals 인수 — 2025 매출 약 SEK 3.6억·직원 500명(미나스제라이스), 2027년 초 종결 예정",
+      "tag": "기업",
+      "u": "https://www.home.sandvik/en/news-and-media/news/2026/11/sandvik-to-acquire-brazilian-mining-wear-and-spare-parts-manufacturer-del-rey-minerals/"
+    },
+    {
+      "d": "2026-11-25",
+      "t": "에피록, Pit Viper 발파공 드릴용 Digital Vision System 출시 — RCS 5·텔레리모트 기종의 아날로그 카메라 대체, 저대역폭 설계·자가세정 옵션, SmartROC 적용은 2027년",
+      "tag": "기업",
+      "u": "https://www.intelligentbuild.tech/2026/11/25/epiroc-reaches-major-autonomous-machinery-milestone/"
+    },
+    {
+      "d": "2026-11-24",
+      "t": "테렉스, 고소작업대 'Genie' 사업부를 캐나다 Linamar에 현금 $14억에 매각 합의(11/23) — 2027년 종결 예정, 잔존 3개 부문 1~9월 매출 약 $43억·수주잔고 약 $62억",
+      "tag": "기업",
+      "u": "https://datatooza.com/article/20261124201419174252ef354d2f_80"
+    },
+    {
       "d": "2026-11-23",
       "t": "수산세보틱스 3분기 연결 매출 476억원(-9.6%)·영업이익 24억원(-41.8%, OPM 5.0%)·당기순손실 10억원 — 11/16 제출 분기보고서 기준",
       "tag": "자사",
       "u": "https://www.vegannews.co.kr/news/article.html?no=409638"
-    },
-    {
-      "d": "2026-11-21",
-      "t": "영국 TRA, 중국산 굴착기(11~80t) 반덤핑 '흡수 재심' 초기판정 — Sany 32.82→43.77%, LiuGong 20.09→43.23%, 기타 40.08→81.49% 상향 제안(JCB 요청, Cat 18.81% 유지)",
-      "tag": "제품",
-      "u": "https://www.constructionbriefing.com/news/uk-watchdog-proposes-even-higher-duty-on-chinese-excavators-of-up-to-8016/8137313.article"
-    },
-    {
-      "d": "2026-11-21",
-      "t": "HD건설기계 인도 1~9월 생산 6,405대(+26.3%)·2030년 연 13,000대 목표, 두산밥캣 북미 1~9월 매출 +7.3%·소형장비 생산 65,900대(+13.8%) — K-건설기계 생산·판매축 다변화",
-      "tag": "기업",
-      "u": "https://newsway.co.kr/news/view?ud=2026112016130789741"
-    },
-    {
-      "d": "2026-11-20",
-      "t": "중국 10월 굴착기 생산 32,472대(+2.7%, 전월비 +6.1%), 1~10월 370,320대(+20.0%) — 국가통계국",
-      "tag": "지역",
-      "u": "https://www.steelorbis.com/steel-news/latest-news/chinas-excavator-output-up-20-percent-in-january-october-2026-1492330.htm"
-    },
-    {
-      "d": "2026-11-20",
-      "t": "베트남 푸꾸옥, 2027 APEC 대비 인프라 확충 — LRT 17.59km(BOT, 약 9,000억동) 공사 중, 220kV 변전소·110kV 송전선 3건 가동(600MVA 이상), 컨벤션센터 내년 3월 준공",
-      "tag": "지역",
-      "u": "https://www.ajunews.com/view/20261119095148278"
-    },
-    {
-      "d": "2026-11-19",
-      "t": "볼보CE–Trimble, F시리즈 굴착기 Co-Pilot에 Earthworks 머신컨트롤 완전 내장 — 추가 캡 하드웨어 제거, 2027년 1Q 일부 기종부터 적용",
-      "tag": "제품",
-      "u": "https://www.constructionbriefing.com/news/volvo-ce-and-trimble-eliminate-extra-hardware-in-new-excavator-tie-up/8137196.article"
-    },
-    {
-      "d": "2026-11-19",
-      "t": "싼이, bauma CHINA 2026(11/23~27)서 AI 에이전트·피지컬 AI 로봇 플랫폼 첫 공개 — 운전실 없는 100t급 무인 광산트럭·무인 전동 롤러, 야외 전시 신모델 60%+·전동화 80%+",
-      "tag": "제품",
-      "u": "https://www.alphabiz.co.kr/news/articleView.html?idxno=199101"
-    },
-    {
-      "d": "2026-11-19",
-      "t": "모리타(Bronto 모회사), Magirus 소방 고가사다리·구조플랫폼 사업 €6,500만에 인수 — 독일 울름 1,650명, 2026 매출 약 €4억(+30%) 전망, 수주잔고 €7.8억",
-      "tag": "기업",
-      "u": "https://vertikal.net/en/news/story/49683/morita-acquires-magirus"
-    },
-    {
-      "d": "2026-11-17",
-      "t": "ICEMA: 인도 2Q FY27(7~9월) 건설기계 내수 29,289대(+23%), 토공 20,168대(+19%)·자재취급 +43% — FY27 내수 126,500~133,500대 전망, 하반기 수요 강세 예상",
-      "tag": "지역",
-      "u": "https://www.autocarpro.in/news/icema-projects-stronger-construction-equipment-demand-in-h2-fy27-135984"
-    },
-    {
-      "d": "2026-11-16",
-      "t": "캐터필러, 충돌경고(CWS)·충돌완화(CMS)·스마트카메라 인체감지를 2027년 신규 건설기계 대부분에 표준 장착 — VisionLink로 근접사고 영상·위치 분석 제공",
-      "tag": "기업",
-      "u": "https://prnewswire.com/news-releases/caterpillar-makes-advanced-safety-technologies-standard-on-construction-equipment-302940477.html"
-    },
-    {
-      "d": "2026-11-16",
-      "t": "전진건설로봇 3Q 매출 354.9억·영업익 56억…1~3Q 누적 매출 1,288억(+13%)·영업익 195억(OPM 15.1%), 순이익 164억",
-      "tag": "기업",
-      "u": "https://view.asiae.co.kr/article/2026111608375485927"
-    },
-    {
-      "d": "2026-11-16",
-      "t": "중국 Sinoboom, 작업높이 41·44m 전동 텔레스코픽 붐리프트 2종(TB39ERJ·TB42ERJ Plus HD) 추가…336V 배터리, 유럽·인도·동남아 판매 개시",
-      "tag": "제품",
-      "u": "https://vertikal.net/en/news/story/49659/sinoboom039s-big-electric-booms"
     }
   ],
   "sources": [
