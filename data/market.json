@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-14",
   "cycle": "2026-12",
   "headline": "12월 레이더: 중국 굴착기 11월 20,600대(+2.9%)로 증가율 급둔화 — 내수 -4.6%(올해 두 번째 역성장)·수출 +10%, 1~11월 255,099대(+20.2%). 일본 CEMA 10월 출하 +12.9%(12개월 연속), 인도 ICEMA 2Q FY27 +23%, 인도네시아 굴착기 1~10월 +17.2%(농원 주도). Deere FY26 4Q 건설·임업 +12%, FY27 C&F 0~+10%·순이익 $45~52.5억 가이던스. 구조 변화: Linamar(Skyjack)가 Genie를 $14억에 인수(AWP 2위 통합), 코마츠는 Astec 도로장비(Roadtec·Carlson) 인수, bauma China(11/24~27)에서 중국 3사 무인·전동 총공세. IMF 10월 WEO 반영 완료(사우디·UAE 2026 역성장 전망). 자사 3Q 매출 476억(-9.6%)·영업이익 24억(-41.8%)·순손실 10억.",
   "kpis": [
@@ -1454,6 +1454,36 @@
   },
   "news": [
     {
+      "d": "2026-12-13",
+      "t": "Off-Highway Research: 2027 세계 건설기계 시장 126.3만대(+2%, 2026 123.7만대), 2030 132.1만대로 2021 피크 수준 회귀 — 북미 AI 데이터센터(PwC: 美 DC 인프라 투자 2027 $1,184억) 견인, 美 주택시장지수 29는 약점; HD건설기계 3Q 영업이익 1,577억원(+23.9%)·두산밥캣 1,336억원(+6.3%)",
+      "tag": "지역",
+      "u": "https://biz.heraldcorp.com/article/10966976"
+    },
+    {
+      "d": "2026-12-11",
+      "t": "Caterpillar 주가 -7.8%($530.20): Nscale이 웨스트버지니아 Monarch AI 데이터센터 공사 중단(NVIDIA 신용보증 협상 지연·IPO 연기) — 총 8GW 계획 중 1단계 2GW 발전기 주문(2026.9~2027.8 인도) 불확실, Barclays는 백로그 $780억 중 '수십억 달러' 추정; Cat은 주문 취소·가이던스 변경 없음",
+      "tag": "기업",
+      "u": "https://247wallst.com/investing/2026/12/11/caterpillar-stock-plunges-8-as-an-ai-data-center-hits-pause/"
+    },
+    {
+      "d": "2026-12-11",
+      "t": "코마츠, 켄터키 렉싱턴 Providence Business Park 25에이커 부지 LOI 체결(12/10) — 미국 리맨(재제조) 거점 확장, 10년간 정규직 96명(평균 시급 $45.29), 주정부 세제혜택 최대 $160만+KEIA $55만; 2026.2 인수한 SRC of Lexington 사업 기반",
+      "tag": "기업",
+      "u": "https://www.ien.com/operations/news/22979925/komatsu-to-expand-us-remanufacturing-footprint"
+    },
+    {
+      "d": "2026-12-09",
+      "t": "볼보CE 인도, 155t급 그리드 전력 전동 굴착기 EC1500 Electric 출시(12/7 콜카타, IMME 2026 연계) — 볼보CE 인도 역대 최대 기종, 버킷 9~12m³·60~100t 덤프 매칭, 급유·충전 불필요·현장 무배출; 인도 대형 광산 전동화 수요 겨냥",
+      "tag": "제품",
+      "u": "https://im-mining.com/2026/12/09/volvo-ce-launches-155-t-class-cable-electric-excavator-the-ec1500-electric"
+    },
+    {
+      "d": "2026-12-08",
+      "t": "HD건설기계 인도법인, IMME 2026 콜카타(12/7~10)에 HX520L 광산 굴착기·HL655A 휠로더 출품 — 2일차 G. Kishan Reddy 석탄광산부 장관 부스 방문; 같은 전시에서 Tata Hitachi ZAXIS 490H·890LCH, Sany 전동 광산장비 4종 공개",
+      "tag": "기업",
+      "u": "https://constructionmirror.com/hyundai-showcases-hx520l-mining-excavator-and-hl655a-wheel-loader-at-imme-kolkata-2026/"
+    },
+    {
       "d": "2026-12-08",
       "t": "CCMA: 11월 중국 굴착기 20,600대(+2.9%) — 내수 9,393대(-4.6%, 올해 두 번째 역성장)·수출 11,207대(+10.0%, 비중 54.4%); 1~11월 255,099대(+20.2%). 휠로더 11월 12,806대(+12.1%), 전동 휠로더 내수 침투율 65.4%; 가동률 54.7%(-1.82p)",
       "tag": "굴착기",
@@ -1464,6 +1494,12 @@
       "t": "Sandvik, First Majestic Silver의 네바다 Jerritt Canyon 금광 재가동용 지하 광산장비 대형 수주 2건 — 11/25 브라질 Del Rey Minerals(마모·예비부품) 인수 발표, 11/24~25 CMD에서 2030 목표 재확인",
       "tag": "기업",
       "u": "https://www.home.sandvik/en/news-and-media/news/"
+    },
+    {
+      "d": "2026-12-07",
+      "t": "인도 CII(Global Mining Summit·IMME 2026 개막): 광산·건설장비 시장 2030년까지 연평균 19% 성장, Rs 3.84 lakh crore($450억) 전망 — 전시 규모 전년比 59%↑(5만㎡·360개사), 파트너국 호주 52개사, 국가 핵심광물 임무·인도-영국 핵심광물 길드 발표",
+      "tag": "지역",
+      "u": "https://www.awazthevoice.in/india-news/rs-lakh-crore-target-for-mining-equipment-segment-by-72233.html"
     },
     {
       "d": "2026-12-07",
@@ -1488,42 +1524,6 @@
       "t": "두산밥캣 9M 영업이익 $4.55억(연간 가이던스 94.4%), 관세환급 $0.81억 제외 시 77.6%(-1.6% YoY); 11월 美 NAHB 주택시장지수 25(2012년 4월 이후 최저)로 소형장비 수요 둔화 우려",
       "tag": "한국",
       "u": "https://ceoscoredaily.com/page/view/2026120311244248185"
-    },
-    {
-      "d": "2026-12-03",
-      "t": "HD건설기계, 중국 10월 굴착기 점유율 Develon 1.2%(전년 2.7%)·Hyundai 1.8%로 하락 — 중국 매출 비중 8.1%(2021 25.9%), 북미·유럽·인도로 축 이동; 볼보CE EC300 High Reach 고소해체 굴착기 공개(2027.2 유럽)",
-      "tag": "한국",
-      "u": "https://biz.heraldcorp.com/article/10957701"
-    },
-    {
-      "d": "2026-12-03",
-      "t": "Liebherr 배터리 전동 광산트럭 T 264, 호주 Fortescue Eliwana 광산 실운영 투입(2027 중반 10대) — 12/1 다롄 선회베어링 양산, 수소 휠로더 L 566 H 브레머하펜 실증 지속",
-      "tag": "전동화",
-      "u": "https://www.liebherr.com/en-de/group/news/news-3704913"
-    },
-    {
-      "d": "2026-11-28",
-      "t": "bauma China 2026(11/24~27): XCMG 무인 군집작업(굴착~다짐) 시연·'완전 자율 플릿' 공급 선언, Sany 400t 전동 광산굴착기, Zoomlion 신에너지·AI 장비 60종(300t 전동 크롤러크레인 ZCC3000AEV) — 중국 3사 전동·무인화로 Cat·코마츠 추격",
-      "tag": "중국",
-      "u": "https://scmp.com/business/china-business/article/3376048/chinese-heavy-machinery-giants-xcmg-sany-deploy-driverless-electric-fleets-global-push"
-    },
-    {
-      "d": "2026-11-27",
-      "t": "인도네시아 굴착기 1~10월 18,939대(+17.2%, PAABI/Powerstat) — 농원 부문이 광산 대신 견인, 2026 +16% 추정; UNTR 코마츠 10M26 3,325대(-16.9%, 광산 -36%·건설 +19%·농원 +34%), 2027 완만 회복",
-      "tag": "동남아",
-      "u": "https://investasi.kontan.co.id/news/penjualan-alat-berat-untr-turun-bagaimana-prospeknya-pada-2027"
-    },
-    {
-      "d": "2026-11-25",
-      "t": "Terex, Aerials(Genie) 부문을 Skyjack 모회사 Linamar에 US$14억(TTM EBITDA 5.5배)에 매각 합의 — 2027 상반기 클로징, Genie·Skyjack 별도 브랜드, 시너지 $1.35억/년, JLG에 이은 '강한 2위' AWP 그룹 탄생",
-      "tag": "고소작업대",
-      "u": "https://www.rermag.com/mergers-acquisitions/news/55421488/skyjack-parent-linamar-corporation-to-acquire-genie-from-terex-corp"
-    },
-    {
-      "d": "2026-11-25",
-      "t": "Deere FY26 4Q: 매출 $121억(-2%)·순이익 $11억(-1%), 건설·임업 매출 $38억(+12%)·영업이익 $3.39억(-3%); FY27 순이익 $45~52.5억, C&F 매출 보합~+10%(데이터센터 붐). 11/12 코마츠, Astec 도로장비 Roadtec·Carlson 인수 발표(2027.1.1 클로징)",
-      "tag": "기업",
-      "u": "https://www.manufacturingdive.com/news/deere-posts-q4-2026-decline-tractor-business-optimistic-outlook-2027/875763/"
     }
   ],
   "sources": [
