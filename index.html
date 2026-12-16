@@ -1,13 +1,4 @@
-<!doctype html>
-<html lang="ko">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="robots" content="noindex">
-<style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px system-ui,sans-serif;background:#f9f9f7}img{max-width:100%}[hidden]{display:none!important}.db-only{display:none!important}</style>
-<script data-goatcounter="https://soosan-radar.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
-</head>
-<body>
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <title>건설기계 마켓 레이더</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
@@ -185,6 +176,7 @@ dl.kv dt{color:var(--fg-2)}dl.kv dd{margin:0}
     <button role="tab" aria-selected="false" data-tab="companies">기업별</button>
     <button role="tab" aria-selected="false" data-tab="country">국가 지표</button>
     <button role="tab" aria-selected="false" data-tab="vn">특장차 수요 (베트남)</button>
+    <button role="tab" aria-selected="false" data-tab="kr">한국 전망</button>
     <button role="tab" aria-selected="false" data-tab="sources">출처·갱신</button>
   </nav>
 </div></header>
@@ -216,7 +208,7 @@ dl.kv dt{color:var(--fg-2)}dl.kv dd{margin:0}
 <section class="view" id="tab-products" role="tabpanel" hidden>
   <p class="lead">수산세보틱스 홈페이지 제품군 기준으로 시장 규모·수요 동인·경쟁사·신제품 아이디어 시드를 정리했습니다. 각 제품에 연동되는 거시지표 코드는 「국가 지표」 탭의 지표와 같습니다.</p>
   <div class="prod" id="products"></div>
-  <div class="block card db-only">
+  <div class="block card">
     <h3>제품 추가 등록</h3>
     <p class="status">여기에 등록한 제품은 다음 달 자동 수집 때 조사 대상에 포함됩니다. (저장은 이 페이지의 데이터 저장소에 됩니다)</p>
     <form class="add" id="f-prod">
@@ -244,7 +236,7 @@ dl.kv dt{color:var(--fg-2)}dl.kv dd{margin:0}
     <div class="status" id="yt-src"></div>
   </div>
   <div class="block" id="companies"></div>
-  <div class="block card db-only">
+  <div class="block card">
     <h3>기업 추가 등록</h3>
     <p class="status">등록한 기업은 다음 달 자동 수집부터 실적·뉴스를 함께 추적합니다.</p>
     <form class="add" id="f-co">
@@ -306,7 +298,7 @@ dl.kv dt{color:var(--fg-2)}dl.kv dd{margin:0}
       <div id="natstat" class="status"></div>
     </div>
 
-    <div class="block card db-only">
+    <div class="block card">
       <h3>관심 국가로 저장</h3>
       <p class="status" style="margin-top:4px">저장한 국가는 다음 달 자동 수집 때 해당국 건설·광산 뉴스와 지표 변화를 함께 정리합니다.</p>
       <form class="add" id="f-cty">
@@ -315,7 +307,7 @@ dl.kv dt{color:var(--fg-2)}dl.kv dd{margin:0}
       </form>
     </div>
   </div>
-  <div class="block card db-only">
+  <div class="block card">
     <h3>관심 국가 목록</h3>
     <div class="userlist" id="user-countries"></div>
     <div class="status" id="db-status-t"></div>
@@ -353,6 +345,85 @@ dl.kv dt{color:var(--fg-2)}dl.kv dd{margin:0}
   </div>
 </section>
 
+<!-- ===== 한국 전망 ===== -->
+<section class="view" id="tab-kr" role="tabpanel" hidden>
+  <p class="lead" id="kr-headline"></p>
+  <div class="status" id="kr-src" style="margin:-8px 0 12px"></div>
+  <div class="grid g3" id="kr-kpis"></div>
+  <div class="block grid g2">
+    <div class="card">
+      <h3 id="kr-ft-title"></h3>
+      <div class="tscroll"><table id="kr-ft"></table></div>
+      <div class="status" id="kr-ft-src"></div>
+    </div>
+    <div class="card">
+      <h3>2027 상방 동력 · 하방 압력</h3>
+      <div class="cols"><div><h4 style="color:var(--pos)">▲ 상방</h4><ul id="kr-up"></ul></div><div><h4 style="color:var(--neg)">▼ 하방</h4><ul id="kr-down"></ul></div></div>
+    </div>
+  </div>
+  <div class="block card">
+    <h3 id="kr-chain-title"></h3>
+    <p class="status" id="kr-chain-note" style="margin:4px 0 8px"></p>
+    <div class="grid" id="kr-chain" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr))"></div>
+  </div>
+  <div class="block" id="kr-reg" hidden>
+    <h2 id="kr-reg-title"></h2>
+    <p class="lead" id="kr-reg-summary" style="max-width:none"></p>
+    <div class="grid g2">
+      <div class="card">
+        <h3>기종별 보유대수 추이 (2010 → 2026.9)</h3>
+        <p class="status" id="kr-reg-stock-note" style="margin:2px 0 6px"></p>
+        <div class="tscroll"><table id="kr-reg-stock"><thead><tr><th>기종</th><th>추이</th><th class="num">2019</th><th class="num">2024</th><th class="num">2025</th><th class="num">2026.9</th><th class="num">'25 증감</th><th class="num">'26 YTD</th></tr></thead><tbody></tbody></table></div>
+      </div>
+      <div class="card">
+        <h3 id="kr-reg-model-title"></h3>
+        <div id="kr-reg-model-chart"></div>
+        <p style="font-size:.86rem;margin:8px 0 0" id="kr-reg-model-body"></p>
+      </div>
+    </div>
+    <div class="card" style="margin-top:12px">
+      <h3 id="kr-reg-flows-title"></h3>
+      <div class="tscroll"><table id="kr-reg-flows"></table></div>
+      <div class="status" id="kr-reg-flows-note"></div>
+    </div>
+    <div class="grid g2" style="margin-top:12px">
+      <div class="card">
+        <h3 id="kr-reg-biz-title"></h3>
+        <div class="bars" id="kr-reg-biz" style="margin-top:8px"></div>
+        <div class="status" id="kr-reg-biz-note"></div>
+      </div>
+      <div class="card">
+        <h3 id="kr-reg-regions-title"></h3>
+        <div class="tscroll"><table id="kr-reg-regions"></table></div>
+        <div class="status" id="kr-reg-regions-note"></div>
+      </div>
+    </div>
+    <div class="card" style="margin-top:12px">
+      <h3>자사 시사점 (등록 통계 기준)</h3>
+      <ul id="kr-reg-points" style="font-size:.86rem;margin:6px 0 0;padding-left:18px"></ul>
+      <div class="status" id="kr-reg-src"></div>
+    </div>
+  </div>
+  <div class="block card">
+    <h3>통계 사이트에서 얻을 수 있는 데이터 — 지표 카탈로그</h3>
+    <p class="status" style="margin:4px 0 8px">카테고리별로 어디서(출처) · 무엇을(데이터) · 얼마나 자주(주기) 받을 수 있고, 자사 제품 수요 예측에 어떻게 쓰는지 정리했습니다.</p>
+    <div class="links" id="kr-src-filter"></div>
+    <div class="tscroll"><table id="kr-sources"><thead><tr><th>구분</th><th>출처</th><th>데이터</th><th>주기</th><th>건설기계 수요 예측에의 활용</th></tr></thead><tbody></tbody></table></div>
+  </div>
+  <div class="block card">
+    <h3 id="kr-method-title"></h3>
+    <div class="grid" id="kr-method" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr));margin-top:8px"></div>
+    <h4 style="margin:12px 0 4px;font-size:.8rem;color:var(--fg-2)">주의할 점</h4>
+    <ul id="kr-caveats" style="font-size:.84rem;color:var(--fg-2);margin:0;padding-left:18px"></ul>
+  </div>
+  <div class="block card">
+    <h3 id="kr-calc-title"></h3>
+    <p class="status" style="margin:4px 0 6px">제품별로 연동 지표(CERIK 2027 전망치)를 가중 평균한 '복합 수요지표 증가율'에 탄성치 β를 곱해 2027 수요 증가율을 계산합니다. 기준값에는 2026 자사 판매(대수 또는 금액)를 넣으세요. 전망치·가중치·β 모두 수정할 수 있으며 입력값은 이 브라우저에 기억됩니다.</p>
+    <div id="kr-calc-legend"></div>
+    <div id="kr-calc"></div>
+  </div>
+</section>
+
 <!-- ===== 출처 ===== -->
 <section class="view" id="tab-sources" role="tabpanel" hidden>
   <p class="lead">이 페이지는 매월 1회 자동 수집으로 갱신됩니다. 수집 주기와 1차 출처는 아래와 같습니다.</p>
@@ -368,7 +439,6 @@ dl.kv dt{color:var(--fg-2)}dl.kv dd{margin:0}
       <dt>검증</dt><dd>2차 출처(기사)에서 가져온 수치는 출처를 함께 표기했습니다. 옐로우테이블 금액은 KHL 원문 확인을 권장합니다.</dd>
     </dl>
   </div>
-  <div class="foot">접속 통계: <a href="https://soosan-radar.goatcounter.com" target="_blank" rel="noopener">soosan-radar.goatcounter.com</a> (GoatCounter, 방문자·페이지뷰·탭별 조회)</div>
   <div class="foot">마지막 갱신: <span id="updated2"></span> · 지표 데이터 기준일: <span id="macro-date"></span></div>
 </section>
 
@@ -400,7 +470,6 @@ function showTab(id, push=true){
   document.querySelectorAll('section.view').forEach(s => s.hidden = (s.id !== 'tab-'+id));
   try { localStorage.setItem('radar.tab', id); } catch(e){}
   if (push) history.replaceState(null, '', '#'+id);
-  try { if (push && window.goatcounter && goatcounter.count) goatcounter.count({path: '/tab/'+id, title: '탭: '+id, event: true}); } catch(e){}
 }
 tabs.forEach(b => b.addEventListener('click', () => showTab(b.dataset.tab)));
 (function(){ let t = (location.hash||'').slice(1); if (!tabs.some(b=>b.dataset.tab===t)) { try { t = localStorage.getItem('radar.tab') || 'overview'; } catch(e){ t='overview'; } } if (!tabs.some(b=>b.dataset.tab===t)) t='overview'; showTab(t,false); })();
@@ -438,11 +507,12 @@ const WEIGHTS = [
 
 /* ---------- 데이터 로드 ---------- */
 let M=null, WB=null, IMF=null, PCT={};
+const DV = 'v=' + Math.floor(Date.now()/3600000); // 1시간 단위 캐시 무효화
 const dataFail = () => { $('#updated').textContent = '데이터를 불러오지 못했습니다'; $('#headline').textContent = '데이터 파일(data/market.json)을 읽지 못했습니다. 페이지를 새로고침해 주세요.'; };
 Promise.all([
-  fetch('data/market.json').then(r=>r.json()),
-  fetch('data/macro.json').then(r=>r.json()),
-  fetch('data/imf.json').then(r=>r.json())
+  fetch('data/market.json?'+DV).then(r=>r.json()),
+  fetch('data/macro.json?'+DV).then(r=>r.json()),
+  fetch('data/imf.json?'+DV).then(r=>r.json())
 ]).then(([m, wb, imf]) => { M=m; WB=wb; IMF=imf; renderMarket(); buildPercentiles(); initCountry(); }).catch(e => { console.error(e); dataFail(); });
 
 /* ---------- 개요·제품·기업 렌더 ---------- */
@@ -602,7 +672,7 @@ function select(iso, focusTab=true){
 }
 /* ---------- 굴착기 판매·수입 (국가별) ---------- */
 let EXC=null;
-fetch('data/excavators.json').then(r=>r.json()).then(d => { EXC=d; if (CUR) renderExc(CUR); }).catch(e => console.error(e));
+fetch('data/excavators.json?'+DV).then(r=>r.json()).then(d => { EXC=d; if (CUR) renderExc(CUR); }).catch(e => console.error(e));
 function renderExc(ct){
   const box = $('#cexc'); if(!box) return;
   if (!EXC){ box.innerHTML = '<h3>굴착기 판매·수입</h3><div class="status">데이터 로딩 중</div>'; return; }
@@ -739,11 +809,13 @@ const NAT = {
   THA:[['NESDC','https://www.nesdc.go.th']],
   ARE:[['FCSC','https://fcsc.gov.ae']]
 };
+const TE_SLUG = {VNM:'vietnam',KOR:'south-korea',PRK:'north-korea',RUS:'russia',TUR:'turkey',EGY:'egypt',IRN:'iran',LAO:'laos',YEM:'yemen',VEN:'venezuela',SYR:'syria',KGZ:'kyrgyzstan',SVK:'slovakia',COD:'democratic-republic-of-the-congo',COG:'republic-of-the-congo',HKG:'hong-kong',MAC:'macau',CZE:'czech-republic',BRN:'brunei',BHS:'bahamas',GMB:'gambia',CIV:'ivory-coast',CPV:'cape-verde',SWZ:'swaziland',PSE:'palestine',TLS:'east-timor',MKD:'macedonia',FSM:'micronesia',STP:'sao-tome-and-principe',KNA:'st-kitts-and-nevis',LCA:'st-lucia',VCT:'st-vincent-and-the-grenadines',VIR:'us-virgin-islands',PRI:'puerto-rico',USA:'united-states',GBR:'united-kingdom',ARE:'united-arab-emirates',TWN:'taiwan',BOL:'bolivia',TZA:'tanzania',SOM:'somalia',SSD:'south-sudan',TTO:'trinidad-and-tobago',BIH:'bosnia-and-herzegovina',ANT:'netherlands-antilles',XKX:'kosovo'};
 function renderLinks(ct){
-  const slug = ct.name.toLowerCase().replace(/[^a-z ]/g,'').trim().replace(/ +/g,'-');
-  const te = [['총고정자본형성','gross-fixed-capital-formation'],['건설생산','construction-output'],['시멘트 생산','cement-production'],['건축허가','building-permits'],['정책금리','interest-rate'],['환율','currency'],['PMI','manufacturing-pmi'],['정부 지출','government-spending']];
+  const slug = TE_SLUG[ct.id] || ct.name.toLowerCase().replace(/[^a-z ]/g,'').trim().replace(/ +/g,'-');
+  // TE는 국가별로 보유 지표가 달라 개별 지표 페이지가 없는 경우가 많음 → 모든 국가에 존재하는 카테고리 페이지와 보편적 지표만 링크
+  const te = [['전체 지표 목록','indicators'],['GDP·총고정자본형성','gdp'],['금리·통화','money'],['환율','currency'],['정부 지출·재정','government'],['산업생산·PMI·시멘트','business'],['건설·주택(있는 경우)','housing'],['정책금리 (직접)','interest-rate']];
   const L = $('#extlinks'); L.innerHTML='';
-  te.forEach(([n,p]) => { const a = el('a',null,`${esc(n)} · TE`); a.href = `https://tradingeconomics.com/${slug}/${p}`; a.target='_blank'; a.rel='noopener'; L.appendChild(a); });
+  te.forEach(([n,p]) => { const a = el('a',null,`${esc(n)} · TE`); a.href = `https://tradingeconomics.com/${slug}/${p}`; a.target='_blank'; a.rel='noopener'; a.title='Trading Economics 카테고리 페이지 — 해당 국가에 있는 지표만 표시됩니다'; L.appendChild(a); });
   const wbL = el('a',null,'World Bank 국가 페이지'); wbL.href=`https://data.worldbank.org/country/${ct.id}`; wbL.target='_blank'; wbL.rel='noopener'; L.appendChild(wbL);
   const imfL = el('a',null,'IMF 국가 전망'); imfL.href=`https://www.imf.org/external/datamapper/profile/${ct.id}`; imfL.target='_blank'; imfL.rel='noopener'; L.appendChild(imfL);
   const ns = $('#natstat'); ns.innerHTML='';
@@ -785,7 +857,7 @@ function miniLine(series, fmtv=v=>v, forecastFrom=null){
   ys.forEach((yy,i)=>{ if(i===0||i===ys.length-1||(fc>0&&i===fc-1)) s+=`<circle cx="${x(i).toFixed(1)}" cy="${y(vals[i]).toFixed(1)}" r="3" fill="var(--s1)"/><text x="${x(i).toFixed(1)}" y="${(y(vals[i])-6).toFixed(1)}" font-size="9" text-anchor="${i===0?'start':i===ys.length-1?'end':'middle'}" fill="var(--fg-2)">${fmtv(vals[i])}</text><text x="${x(i).toFixed(1)}" y="${H-4}" font-size="9" text-anchor="${i===0?'start':i===ys.length-1?'end':'middle'}" fill="var(--muted)">${yy}</text>`; });
   return `<svg viewBox="0 0 ${W} ${H}" style="width:100%;height:auto;display:block">${s}</svg>`;
 }
-fetch('data/vn_trailer.json').then(r=>r.json()).then(V => {
+fetch('data/vn_trailer.json?'+DV).then(r=>r.json()).then(V => {
   $('#vn-summary').textContent = V.summary;
   const kc = $('#kr-cards'); kc.innerHTML='';
   const K = V.korea;
@@ -828,6 +900,89 @@ fetch('data/vn_trailer.json').then(r=>r.json()).then(V => {
   const sr = $('#vn-sources'); sr.innerHTML=''; V.sources.forEach(s => { const a=el('a',null,esc(s.t)); a.href=s.u; a.target='_blank'; a.rel='noopener'; sr.appendChild(a); });
 }).catch(e => { console.error(e); $('#vn-summary').textContent = '특장차 데이터(data/vn_trailer.json)를 불러오지 못했습니다.'; });
 
+/* ---------- 한국 전망 (data/kr_outlook.json) ---------- */
+fetch('data/kr_outlook.json?'+DV).then(r=>r.json()).then(K => {
+  $('#kr-headline').textContent = K.headline;
+  $('#kr-src').innerHTML = `자료: <a href="${esc(K.source_doc.url)}" target="_blank" rel="noopener">${esc(K.source_doc.title)}</a> — ${esc(K.source_doc.org)}, ${esc(K.source_doc.date)} · 정리 ${esc(K.updated)}`;
+  const kp = $('#kr-kpis'); kp.innerHTML='';
+  K.kpis.forEach(x => { const t = el('div','tile'); t.innerHTML = `<div class="lab">${esc(x.label)}</div><div class="val" style="font-size:1.25rem">${esc(x.value)}</div><div class="delta ${x.dir}">${esc(x.delta)}</div><div class="note">${esc(x.note)}</div><div class="src">${esc(x.source)}</div>`; kp.appendChild(t); });
+  const ft = K.forecast_table; $('#kr-ft-title').textContent = ft.title; $('#kr-ft-src').textContent = '출처: ' + ft.source;
+  $('#kr-ft').innerHTML = '<thead><tr>' + ft.cols.map((c,i)=>`<th${i?' class="num"':''}>${esc(c)}</th>`).join('') + '</tr></thead><tbody>' + ft.rows.map(r => `<tr>${r.map((c,i)=> i===0 ? `<td style="white-space:pre${/^\S/.test(c)?';font-weight:600':''}">${esc(c)}</td>` : `<td class="num">${esc(c)}</td>`).join('')}</tr>`).join('') + '</tbody>';
+  $('#kr-up').innerHTML = K.drivers.up.map(d=>`<li>${esc(d)}</li>`).join(''); $('#kr-down').innerHTML = K.drivers.down.map(d=>`<li>${esc(d)}</li>`).join('');
+  $('#kr-chain-title').textContent = K.chain.title; $('#kr-chain-note').textContent = K.chain.note;
+  const ch = $('#kr-chain'); ch.innerHTML='';
+  K.chain.steps.forEach((s,i) => { const d = el('div'); d.style.cssText='background:var(--surface-2);border-radius:8px;padding:10px 12px;position:relative'; d.innerHTML = `<div style="font-size:.78rem;font-weight:600;color:${i===K.chain.steps.length-1?'var(--accent)':'var(--fg-2)'}">${esc(s.stage)}${i<K.chain.steps.length-1?' <span style="float:right;color:var(--muted)">→</span>':''}</div><ul style="margin:6px 0 0;padding-left:16px;font-size:.82rem">${s.items.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`; ch.appendChild(d); });
+  // 국토부 등록 통계
+  if (K.registry){
+    const R = K.registry; $('#kr-reg').hidden = false;
+    $('#kr-reg-title').textContent = R.title; $('#kr-reg-summary').textContent = R.summary; $('#kr-reg-stock-note').textContent = R.stock_note; $('#kr-reg-src').textContent = '출처: ' + R.source;
+    const st = $('#kr-reg-stock tbody'); st.innerHTML='';
+    Object.entries(R.stock).forEach(([k,s]) => { const d25 = s['2025']-s['2024'], d26 = s['2026']-s['2025']; const tr = el('tr'); tr.innerHTML = `<td style="white-space:nowrap">${esc(k)}</td><td style="min-width:120px;padding:2px 8px">${spark(s)}</td><td class="num">${fmt(s['2019'],0)}</td><td class="num">${fmt(s['2024'],0)}</td><td class="num">${fmt(s['2025'],0)}</td><td class="num"><strong>${fmt(s['2026'],0)}</strong></td><td class="num ${d25>=0?'up':'down'}">${d25>0?'+':''}${fmt(d25,0)}</td><td class="num ${d26>=0?'up':'down'}">${d26>0?'+':''}${fmt(d26,0)}</td>`; st.appendChild(tr); });
+    $('#kr-reg-stock').querySelectorAll('svg').forEach(v => { v.style.height='28px'; v.style.width='120px'; });
+    // 모델: 산점도 (건설투자 증가율 vs 굴착기 순증가율)
+    const M = R.model; $('#kr-reg-model-title').textContent = M.title; $('#kr-reg-model-body').textContent = M.body;
+    const D = M.data, W=520, H=230, L=44, Rr=12, T=14, B=30;
+    const xs = D.ci_growth, ys = D.exc_net_pct; const xmin=Math.min(...xs)-1, xmax=Math.max(...xs)+1, ymin=Math.min(...ys)-0.5, ymax=Math.max(...ys)+0.5;
+    const X = v => L + (v-xmin)/(xmax-xmin)*(W-L-Rr), Y = v => T + (ymax-v)/(ymax-ymin)*(H-T-B);
+    let sv = `<line x1="${L}" x2="${W-Rr}" y1="${Y(0).toFixed(1)}" y2="${Y(0).toFixed(1)}" stroke="var(--line)"/><line x1="${X(0).toFixed(1)}" x2="${X(0).toFixed(1)}" y1="${T}" y2="${H-B}" stroke="var(--line)"/>`;
+    sv += `<line x1="${X(xmin).toFixed(1)}" y1="${Y(M.data.ols.a+M.data.ols.b*xmin).toFixed(1)}" x2="${X(xmax).toFixed(1)}" y2="${Y(M.data.ols.a+M.data.ols.b*xmax).toFixed(1)}" stroke="var(--s2)" stroke-width="1.5" stroke-dasharray="5 4"/>`;
+    D.years.forEach((y,i) => { sv += `<circle cx="${X(xs[i]).toFixed(1)}" cy="${Y(ys[i]).toFixed(1)}" r="4.5" fill="var(--s1)" stroke="var(--surface)" stroke-width="1.5"><title>${y}: 건설투자 ${xs[i]}% / 굴착기 순증 ${ys[i]}%</title></circle><text x="${(X(xs[i])+6).toFixed(1)}" y="${(Y(ys[i])-5).toFixed(1)}" font-size="9" fill="var(--fg-2)">${y}</text>`; });
+    sv += `<text x="${W-Rr}" y="${H-8}" font-size="9" text-anchor="end" fill="var(--muted)">실질 건설투자 증가율 (%)</text><text x="4" y="${T+4}" font-size="9" fill="var(--muted)">굴착기 순증가율 (%)</text><text x="${L+4}" y="${H-B-6}" font-size="9" fill="var(--s2)">OLS: y = ${D.ols.a} + ${D.ols.b}x · r=${D.r_same} (n=${D.years.length})</text>`;
+    $('#kr-reg-model-chart').innerHTML = `<svg viewBox="0 0 ${W} ${H}" style="width:100%;height:auto;display:block" role="img" aria-label="건설투자 증가율과 굴착기 순증가율 산점도">${sv}</svg>`;
+    // 유입·유출
+    const F = R.flows; $('#kr-reg-flows-title').textContent = F.title; $('#kr-reg-flows-note').textContent = F.note;
+    $('#kr-reg-flows').innerHTML = '<thead><tr>' + F.cols.map((c,i)=>`<th${i?' class="num"':''}>${esc(c)}</th>`).join('') + '</tr></thead><tbody>' + F.rows.map(r => `<tr>${r.map((c,i)=> i===0 ? `<td style="font-weight:600">${esc(c)}</td>` : `<td class="num ${i===3?(c>=0?'up':'down'):''} ${i===6||i===7?'':''}" ${i===6||i===7?'style="font-weight:600"':''}>${typeof c==='number'?(i===3&&c>0?'+':'')+fmt(c,0):esc(c)}</td>`).join('')}</tr>`).join('') + '</tbody>';
+    // 용도별
+    const Bz = R.business; $('#kr-reg-biz-title').textContent = Bz.title; $('#kr-reg-biz-note').textContent = Bz.dealers + ' · ' + Bz.note;
+    const bb = $('#kr-reg-biz'); bb.innerHTML='';
+    Bz.rows.forEach(r => { const p = r.biz/r.total*100; bb.appendChild(el('div','n', `${esc(r.k)} <span class="chip">${fmt(r.total,0)}대</span>`)); const b = el('div','b'); b.style.width = p+'%'; b.title = `영업용 ${fmt(r.biz,0)} / 자가용 ${fmt(r.own,0)} / 관용 ${fmt(r.gov,0)}`; bb.appendChild(b); bb.appendChild(el('div','v', `영업용 ${fmt(p,1)}%`)); });
+    // 시도별
+    const Rg = R.regions; $('#kr-reg-regions-title').textContent = Rg.title; $('#kr-reg-regions-note').textContent = Rg.note;
+    $('#kr-reg-regions').innerHTML = '<thead><tr>' + Rg.cols.map((c,i)=>`<th${i?' class="num"':''}>${esc(c)}</th>`).join('') + '</tr></thead><tbody>' + Rg.rows.map(r => `<tr>${r.map((c,i)=> i===0 ? `<td style="white-space:nowrap">${esc(c)}</td>` : `<td class="num">${fmt(c,0)}</td>`).join('')}</tr>`).join('') + '</tbody>';
+    $('#kr-reg-points').innerHTML = M.points.map(p=>`<li>${esc(p)}</li>`).join('');
+  }
+  // 출처 카탈로그 + 필터
+  const cats = [...new Set(K.sources.map(s=>s.cat))]; let cur='전체';
+  const fl = $('#kr-src-filter'); const tb = $('#kr-sources tbody');
+  function renderSrc(){ tb.innerHTML=''; K.sources.filter(s=>cur==='전체'||s.cat===cur).forEach(s => { const tr = el('tr'); tr.innerHTML = `<td><span class="chip">${esc(s.cat)}</span></td><td>${s.u?`<a href="${esc(s.u)}" target="_blank" rel="noopener">${esc(s.n)}</a>`:esc(s.n)}</td><td>${esc(s.data)}</td><td style="white-space:nowrap">${esc(s.freq)}</td><td style="color:var(--fg-2)">${esc(s.use)}</td>`; tb.appendChild(tr); }); [...fl.children].forEach(a => a.style.background = a.textContent===cur ? 'var(--accent-soft)' : ''); }
+  ['전체',...cats].forEach(c => { const a = el('a',null,esc(c)); a.href='#kr'; a.addEventListener('click', e=>{ e.preventDefault(); cur=c; renderSrc(); }); fl.appendChild(a); }); renderSrc();
+  $('#kr-method-title').textContent = K.method.title;
+  const mt = $('#kr-method'); mt.innerHTML=''; K.method.steps.forEach(s => { const d = el('div'); d.style.cssText='background:var(--surface-2);border-radius:8px;padding:10px 12px'; d.innerHTML = `<div style="font-weight:600;font-size:.9rem">${esc(s.n)}</div><p style="margin:6px 0 0;font-size:.84rem;color:var(--fg-2)">${esc(s.body)}</p>`; mt.appendChild(d); });
+  $('#kr-caveats').innerHTML = K.method.caveats.map(c=>`<li>${esc(c)}</li>`).join('');
+  // 계산기
+  $('#kr-calc-title').textContent = K.calc.title; $('#kr-calc-legend').innerHTML = srcLegend();
+  const box = $('#kr-calc'); box.innerHTML='';
+  K.calc.products.forEach(p => {
+    let saved={}; try { saved = JSON.parse(localStorage.getItem('radar.kr.'+p.id)||'{}'); } catch(e){}
+    const d = el('div','card'); d.style.marginTop='10px';
+    d.innerHTML = `<h3 style="font-size:.95rem">${esc(p.name)}</h3><p class="status" style="margin:2px 0 6px">${esc(p.note)}</p>
+      <div class="calc">
+        <div><label for="kr-${p.id}-base">기준값 (2026 판매, 대수 또는 금액)</label><input id="kr-${p.id}-base" type="number" min="0" value="${saved.base??100}"></div>
+        ${p.drivers.map((dr,i)=>`<div><label for="kr-${p.id}-d${i}">${esc(dr.k)} (%)</label><input id="kr-${p.id}-d${i}" type="number" step="0.1" value="${saved['d'+i]??dr.v}"></div><div><label for="kr-${p.id}-w${i}">가중치 ${esc(dr.k.split('(')[0])}</label><input id="kr-${p.id}-w${i}" type="number" min="0" max="100" step="5" value="${saved['w'+i]??dr.w}"></div>`).join('')}
+        <div><label for="kr-${p.id}-beta">탄성치 β (${esc(p.beta_range)})</label><input id="kr-${p.id}-beta" type="number" step="0.1" min="0" value="${saved.beta??p.beta}"></div>
+        <div><label for="kr-${p.id}-extra">${esc(p.extra_label)}</label><input id="kr-${p.id}-extra" type="number" step="0.5" value="${saved.extra??p.extra}"></div>
+        <div class="out" id="kr-${p.id}-out"></div>
+      </div>`;
+    box.appendChild(d);
+    const ids = ['base','beta','extra',...p.drivers.flatMap((_,i)=>['d'+i,'w'+i])];
+    const g = k => +$(`#kr-${p.id}-${k}`).value || 0;
+    const calc = () => {
+      const base=g('base'), beta=g('beta'), extra=g('extra'); let num=0, den=0;
+      p.drivers.forEach((_,i)=>{ const w=g('w'+i); num += g('d'+i)*w; den += w; });
+      const comp = den ? num/den : 0;
+      const rows = K.calc.scenarios.map(s => { const r = beta*(comp+s.d)+extra; const t = base*(1+r/100); return `<tr><td>${esc(s.k)}</td><td class="num">${fmt(comp+s.d,1)}%</td><td class="num">${fmt(r,1)}%</td><td class="num"><strong>${fmt(t, base>=1000?0:1)}</strong></td></tr>`; }).join('');
+      $(`#kr-${p.id}-out`).innerHTML = `<table><thead><tr><th>시나리오</th><th class="num">복합 수요지표</th><th class="num">2027 수요 증가율</th><th class="num">2027 제안 목표</th></tr></thead><tbody>${rows}</tbody></table><div class="status">복합 수요지표 = 가중평균(${p.drivers.map((dr,i)=>`${esc(dr.k.split('(')[0])} ${fmt(g('d'+i),1)}%×${g('w'+i)}`).join(' + ')}) ÷ ${den} = ${fmt(comp,2)}% · 수요 증가율 = β ${beta} × 복합지표 + ${extra}%p</div>`;
+      const o = {}; ids.forEach(k => o[k]=g(k)); try { localStorage.setItem('radar.kr.'+p.id, JSON.stringify(o)); } catch(e){}
+    };
+    ids.forEach(k => $(`#kr-${p.id}-${k}`).addEventListener('input', calc));
+    markSrc(`kr-${p.id}-base`, saved.base!=null ? 'user' : 'need', '자사 2026 판매 실적 (기본 100은 지수 계산용)');
+    p.drivers.forEach((dr,i)=>{ markSrc(`kr-${p.id}-d${i}`, saved['d'+i]!=null ? 'user' : 'auto', 'CERIK 2026-11-12 전망치 / 기획예산처 예산안'); markSrc(`kr-${p.id}-w${i}`, saved['w'+i]!=null ? 'user' : 'assume', '제품-공종 연관도 경험치'); });
+    markSrc(`kr-${p.id}-beta`, saved.beta!=null ? 'user' : 'assume', '업계 경험치. 자사 과거 판매 vs 수주·착공 회귀로 보정 권장');
+    markSrc(`kr-${p.id}-extra`, saved.extra!=null ? 'user' : 'assume', '정책·교체 효과 가정');
+    calc();
+  });
+}).catch(e => { console.error(e); $('#kr-headline').textContent = '한국 전망 데이터(data/kr_outlook.json)를 불러오지 못했습니다.'; });
+
 /* ---------- 저장소 (db) ---------- */
 (async function(){
   const setStatus = (s) => ['#db-status-p','#db-status-c','#db-status-t'].forEach(id => { $(id).textContent = s; });
@@ -860,5 +1015,4 @@ fetch('data/vn_trailer.json').then(r=>r.json()).then(V => {
 })();
 </script>
 
-</body>
-</html>
+</body></html>
